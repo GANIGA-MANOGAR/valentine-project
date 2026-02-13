@@ -1,0 +1,144 @@
+body.gmail{
+    background:#f1f3f4;
+    font-family: Arial;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.mail-box{
+    background:white;
+    width:400px;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+.open-btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#d93025;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+    font-weight:bold;
+}
+
+body.love{
+    background:linear-gradient(45deg,#ff9a9e,#fad0c4);
+    overflow:hidden;
+    text-align:center;
+    padding-top:150px;
+    color:white;
+}
+
+.heart{
+    position:absolute;
+    width:20px;
+    height:20px;
+    background:red;
+    transform:rotate(45deg);
+    animation:float 6s linear infinite;
+}
+
+.heart::before,
+.heart::after{
+    content:'';
+    position:absolute;
+    width:20px;
+    height:20px;
+    background:red;
+    border-radius:50%;
+}
+
+.heart::before{ top:-10px; left:0;}
+.heart::after{ left:-10px; top:0;}
+
+@keyframes float{
+    0%{transform:translateY(0) rotate(45deg);opacity:1;}
+    100%{transform:translateY(-100vh) rotate(45deg);opacity:0;}
+}
+
+.loveBtn{
+    padding:15px 30px;
+    border:none;
+    background:white;
+    color:#ff4d6d;
+    border-radius:30px;
+    font-size:18px;
+}
+
+body.final{
+    background:black;
+    color:white;
+    text-align:center;
+    padding-top:50px;
+}
+
+video{
+    width:80%;
+    border-radius:20px;
+    margin-top:20px;
+}
+
+body.question{
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    text-align:center;
+    color:white;
+    padding-top:100px;
+    overflow:hidden;
+}
+
+.cartoon{
+    width:200px;
+    margin-bottom:20px;
+}
+
+.buttons button{
+    padding:15px 30px;
+    font-size:20px;
+    border:none;
+    border-radius:30px;
+    margin:10px;
+    cursor:pointer;
+}
+
+#yesBtn{
+    background:white;
+    color:#ff4d6d;
+}
+
+#noBtn{
+    background:black;
+    color:white;
+    position:absolute;
+}
+
+.loveImg{
+    position:absolute;
+    width:150px;
+    bottom:20px;
+    animation:floatImg 3s ease-in-out infinite;
+}
+
+.left{
+    left:20px;
+}
+
+.right{
+    right:20px;
+}
+
+@keyframes floatImg{
+    0%{ transform:translateY(0px); }
+    50%{ transform:translateY(-20px); }
+    100%{ transform:translateY(0px); }
+}
+.celebrate{
+    width:180px;
+    margin:15px;
+}
+
